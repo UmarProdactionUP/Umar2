@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">isa2</string>
+
+    <string-array name="phrases_array">
+        <item>Привет! Это случайная фраза.</item>
+        <item>Сегодня отличный день!</item>
+        <item>Удача улыбается тебе.</item>
+        <item>Продолжай в том же духе!</item>
+        <item>Круто, ты нажал кнопку!</item>
+    </string-array>
+</resources>
